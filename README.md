@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+# Niklas Kotilainen
 **nikl31/nikl31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
